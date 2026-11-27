@@ -1,1 +1,1 @@
-# Student-Result-and-Grade-Analuzer
+# Student-Result-and-Grade-Analyzer
